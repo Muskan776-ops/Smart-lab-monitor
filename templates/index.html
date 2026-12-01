@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Smart Lab Monitor</title>
+    <link rel="stylesheet" href="css_1.css">
 </head>
 
 <body>
@@ -30,7 +31,7 @@
         <div class="system">
             <span class="online-dot"></span>
             System Online
-            <small>Monitoring Active</small>
+            <small>Last updated: 2023-10-01 10:00</small>
         </div>
     </aside>
 
@@ -41,12 +42,84 @@
                 <p id="pagesubheading">Monitor your lab computers in real time</p>
             </div>
             <div class="profile">🔔 &nbsp; Lab Incharge
-
             </div>
-        </header>
 
-        
+        </header>
+        <section class="content">
+            <div class="card">
+                <h3>💻 Total PCs</h3>
+                <h2>30</h2>
+            </div>
+            <div class="card">
+                <div class="green-dot"></div>
+                <h3> Healthy</h3>
+                <h2>25</h2>
+            </div>
+            <div class="card">
+                <h3>⚠️ Warning</h3>
+                <h2>5</h2>
+            </div>
+            <div class="card">
+                <div class="exclamation-dot"></div>
+                <h3>❗ Critical</h3>
+                <h2>0</h2>
+            </div>
+            <div class="card">
+                <div class="off-wifi"></div>
+                <h3>Offline</h3>
+                <h2>2</h2>
+            </div>
+        </section>
+        <section class="charts">
+            <div class="chart-card">
+                <h3>PC Status Overview</h3>
+                <canvas id="statusChart"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>Resource Usage(Average)</h3>
+                <canvas id="resourceChart"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>CPU Usage Trend(Last 6 Hours)</h3>
+                <canvas id="cpuChart"></canvas>
+            </div>
+        </section>
+
+        <section class="table">
+            <h3>Recently Monitored PCs</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ComputerName</th>
+                        <th>CPU</th>
+                        <th>RAM</th>
+                        <th>Network</th>
+                        <th>Status</th>
+                        <th>Last Seen</th>
+                    </tr>
+                </thead>
+                <tbody id="computer-data">
+                    <tr>
+                        <td>LC-PC-01</td>
+                        <td>23%</td>
+                        <td>67%</td>
+                        <td>56%</td>
+                        <td>connected</td>
+                        <td>2023-10-01 10:00</td>
+                    </tr>
+                    <tr>
+                        <td>LC-PC-02</td>
+                        <td>45%</td>
+                        <td>89%</td>
+                        <td>78%</td>
+                        <td>connected</td>
+                        <td>2023-10-01 10:05</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
     </main>
+
 </body>
 
-</html>
+</html

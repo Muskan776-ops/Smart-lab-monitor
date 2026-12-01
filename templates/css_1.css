@@ -1,0 +1,151 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+}
+
+body{
+    font-family : Arial , sans-serif;
+    background-color : #f4f7fb;
+    color : #1e293b;
+}
+
+body{
+    display : flex;
+    min-height : 100vh;
+}
+
+aside{
+    width : 270px;
+    min-height : 100vh;
+    flex-shrink : 0;
+}
+
+.main{
+    flex : 1;
+    min-width : 0;
+}
+
+aside{
+    background-color : #082b49;
+    color : #f4f7fb;
+    padding : 20px;
+
+    display : flex;
+    flex-direction : column;
+}
+
+aside >div:first-child{ 
+    padding : 10px ;
+    margin-bottom : 35px;
+}
+
+aside h3 {
+    font-size : 20px;
+    margin-bottom : 5px;
+}
+
+aside p {
+    font-size : 14px;
+    color : #cbd5e1;
+}
+
+aside nav{
+    display : flex;
+    flex-direction : column;
+    gap : 12px;
+}
+
+aside nav a{
+    display : flex;
+    text-decoration : none;
+    color :white;
+    padding : 14px;
+    border-radius : 8px;
+    font-size : 16px;
+   
+}
+
+aside nav a:hover{
+    background-color : #2166c5;
+}
+
+aside >div:last-child{
+    margin-top : auto;
+    font-size : 15px 10px;
+    color : #cbd5e1;
+}
+
+aside small {
+    display : block;
+    color : #cbd5e1;
+    margin-top : 8px;
+}
+
+.main > header{
+    background-color : #f4f7fb;
+    padding : 25px 30px;
+
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+    border-bottom : 1px solid #e5e7eb;
+}
+
+.main header h1{
+    font-size : 25px;
+    color : #172b45;
+    margin-bottom : 8px;
+
+}
+
+.main header p{
+    font-size : 15px;
+    color : #718096;
+}
+
+.main > section:nth-of-type(1){
+    display : grid;
+    grid-template-columns : repeat(5,1fr);
+    gap : 18px;
+    padding : 25px 25px 0;
+
+}
+
+.main > section:nth-of-type(1) >div{
+    background-color : #f4f7fb;
+    padding : 22px;
+    border-radius : 12px;
+    box-shadow : 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.main > section:nth-of-type(1) h3{
+    font-size : 15px;
+    margin-bottom : 12px;
+}
+
+.main > section:nth-of-type(1) h2{
+    font-size : 27px;
+    
+}
+
+.main > section:nth-of-type(1)>div:nth-child(1){
+    background-color: #e8f5ff;
+}
+
+.main > section:nth-of-type(1)>div:nth-child(2){
+    background-color: #e5f8ef;
+}
+
+.main > section:nth-of-type(1)>div:nth-child(3){
+    background-color: #fff6df;
+}
+
+.main > section:nth-of-type(1)>div:nth-child(4){
+    background-color: #ffebeb;
+}
+
+.main > section:nth-of-type(1)>div:nth-child(5){
+    background-color: #eef1f5;
+}
+
