@@ -149,3 +149,106 @@ aside small {
     background-color: #eef1f5;
 }
 
+.main >section:nth-of-type(2){
+    display : grid;
+    grid-template-columns : 1fr 1fr;
+    gap : 20px;
+
+    padding : 25px;
+}
+
+.main >section:nth-of-type(2) >div{
+    background-color : #f4f7fb;
+    padding : 22px;
+    border-radius : 12px;
+    box-shadow : 0 2px 8px rgba(0,0,0,0.1);
+    min-width : 0;
+}
+
+.main >section:nth-of-type(2) h3{
+    font-size : 18px;
+    margin-bottom : 20px;
+}
+
+.main >section:nth-of-type(2) canvas{
+    width : 100% !important;
+    height : 280px 
+}
+
+
+.main >section:nth-of-type(3){
+    background-color : white;
+    margin:0 25px 25px;
+    padding : 22px;
+    border-radius : 12px;
+     
+    box-shadow : 0 2px 8px rgba(0,0,0,0.05);
+
+    overflow-x :auto
+
+}
+
+.main >section:nth-of-type(3) h3{
+  font-size : 19px;
+  margin-bottom: 20px;
+}
+
+table {
+    width : 100%;
+    border-collapse : collapse;
+    text-align : left;
+}
+
+th{
+    background-color : #f1f5f9;
+    padding : 15px;
+    font-size : 14px;
+}
+
+td{
+    padding:15px;
+    border-bottom : 1px solid #e5e7eb;
+    
+}
+
+tbody tr:hover{
+    background-color : #f8fafc;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+    
+
+
+
