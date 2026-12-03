@@ -67,8 +67,15 @@ aside nav a{
 }
 
 aside nav a:hover{
+    background-color : #2166c5; 
+    
+
+}
+
+aside nav a.active{
     background-color : #2166c5;
 }
+
 
 aside >div:last-child{
     margin-top : auto;
@@ -77,7 +84,7 @@ aside >div:last-child{
 }
 
 aside small {
-    display : block;
+    display : flex;
     color : #cbd5e1;
     margin-top : 8px;
 }

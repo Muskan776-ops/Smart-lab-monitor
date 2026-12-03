@@ -2,6 +2,7 @@
     margin : 0;
     padding : 0;
     box-sizing : border-box;
+    
 }
 
 body{
@@ -25,6 +26,8 @@ aside{
     flex : 1;
     min-width : 0;
 }
+
+
 
 aside{
     background-color : #082b49;
@@ -68,6 +71,10 @@ aside nav a{
 
 
 aside nav a:hover{
+    background-color : #2166c5;
+}
+
+aside nav a.active{
     background-color : #2166c5;
 }
 

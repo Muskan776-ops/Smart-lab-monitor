@@ -70,6 +70,10 @@ aside nav a:hover{
     background-color : #2166c5;
 }
 
+aside nav a.active{
+    background-color : #2166c5;
+}
+
 aside >div:last-child{
     margin-top : auto;
     font-size : 15px 10px;
