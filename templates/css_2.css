@@ -85,3 +85,191 @@ aside small {
     color : #cbd5e1;
     margin-top : 8px;
 }
+
+.computer-header {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 35px;
+    background-color: white;
+}
+
+.computer-header h1 {
+    font-size : 26px;
+    margin-bottom:8px;
+    color:#172b45;
+}
+
+.compter-header p {
+    color:#718096;
+    font-size:15px;
+}
+
+.header-control {
+    display:flex;
+    gap:20px;
+    align-items:center;
+
+}
+
+.header-control input{
+    width: 350px;
+    padding:13px 15px;
+
+    border:1px solid #e2e8f0;
+    border-radius: 8px;
+
+    font-size: 14px;
+    outline:none;
+}
+
+.header-controls input:focus{
+    border-color : #2563eb;
+}
+
+.header-controls select {
+    width:180px;
+    padding : 13px;
+
+    border : 1px solid #e2e8f0;
+    border-radius : 8px;
+
+    background-color : white;
+    font-size: 14px;
+}
+
+.computer-section {
+    margin : 15px 30px;
+    background-color:white;
+
+    border-radius:12px ;
+    overflow-x:auto;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0,0.4);
+
+}
+
+.computer-list{
+    width: 100%;
+    border-collapse: collapse;
+    text-align : left;
+}
+
+.computer-list thead {
+    background-color: #f1f5f9;
+}
+
+.computer-list th{
+    padding: 20px 15px;
+    font-size:30px;
+
+}
+
+.computer-list {
+    width: 100%;
+    border-collapse:collapse;
+    text-align: left;
+
+
+}
+
+.computer-list thead {
+    background-color:#f1f5f9;
+}
+
+.computer-list th {
+    padding :10px 15px;
+    font-size : 14px;
+    color:#334155;
+    white-space : nowrap;
+
+}
+
+.computer-list tbody tr hover{
+    background-color:#f8fafc;
+}
+
+
+.Status {
+    display: inline-block;
+    padding: 9px 15px;
+    border-radius :25px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+}
+
+.connected {
+    background-color:#d1fae5;
+    color:#059669;    
+}
+
+.disconnected {
+    background-color: #fef0c7;
+    color:#b7791f;
+}
+
+.critical {
+    background-color: #fee2e2;
+    color :#b7791f
+}
+
+.offline {
+    background-color:#e2e8f0;
+    color:#475569;
+}
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 25px 35px;
+}
+
+.page-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.page-buttons button {
+    border: none;
+    background: transparent;
+
+    padding :12px 16px;
+    border-radius: 7px;
+
+    font-size: 15px;
+    cursor:pointer;
+}
+
+.page-buttons button :hover{
+    background-color: #e2e8f0;
+}
+
+.page-buttons button.active {
+    background-color :#2563eb;
+    color: white;
+
+}
+
+.pagination p {
+    font-size:14px;
+    color: #64748b;
+}
+
+pagr-buttons{
+    display:flex;
+    justify-self: unset;
+    align-items:baseline;
+    user-select: none;
+    text-decoration: dotted;
+    justify-content: none;
+    border-radius:0cqmax;
+    
+    
+
+}

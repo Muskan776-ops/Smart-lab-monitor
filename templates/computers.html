@@ -33,5 +33,119 @@
         </div>
     </aside>
     
+    <main class="main">
+        <header class="computer-header">
+            <div>
+                <h1>All Computers</h1>
+                <p>View the current status of all lab computers </p>
+            </div>
+
+            <div class="header-controls">
+                <input type="text" placeholder="Search by computer name...">
+                <select >
+                    <option >All labs</option>
+                    <option >CSE Lab</option>
+                    <option >IT Lab</option>
+                    <option >ECE Lab</option>
+                    <option >Mech Lab</option>
+                </select>
+                  
+            </div>
+        </header>
+
+        <section class="computer-section">
+            <table class="computer-list">
+                <thead>
+                    <tr>
+                        <th>Computer Name</th>
+                        <th>Lab</th>
+                        <th>CPU</th>
+                        <th>RAM</th>
+                        <th>Disk</th>
+                        <th>Network</th>
+                        <th>Status</th>
+                        <th>Last Seen</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>LAB-PC-01</td>
+                        <td>CSE</td>
+                        <td>28%</td>
+                        <td>45%</td>
+                        <td>60%</td>
+                        <td>📊</td>
+                        <td><span class="Status connected">Connected</span></td>
+                        <td>10:20 AM</td>
+                    </tr>
+                    <tr>
+                        <td>LAB-PC-02</td>
+                        <td>CSE</td>
+                        <td>28%</td>
+                        <td>45%</td>
+                        <td>60%</td>
+                        <td>📵</td>
+                        <td><span class="Status disconnected">Connected</span></td>
+                        <td>10:20 AM</td>
+                    </tr>
+                    <tr>
+                        <td>LAB-PC-03</td>
+                        <td>CSE</td>
+                        <td>28%</td>
+                        <td>45%</td>
+                        <td>60%</td>
+                        <td>📊</td>
+                        <td><span class="Status offline">Offline</span></td>
+                        <td>10:20 AM</td>
+                    </tr>
+                    <tr>
+                        <td>LAB-PC-04</td>
+                        <td>CSE</td>
+                        <td>28%</td>
+                        <td>45%</td>
+                        <td>60%</td>
+                        <td>📊</td>
+                        <td><span class="Status connected">Connected</span></td>
+                        <td>10:20 AM</td>
+                    </tr>
+                    
+                    <tr>                                                       
+                        <td>LAB-PC-05</td>                                     
+                        <td>CSE</td>                                           
+                        <td>28%</td>                                           
+                        <td>45%</td>                                               
+                        <td>60%</td>                                           
+                        <td>📊</td>                                                
+                        <td><span class="Status critical">Critical</span></td>
+                        <td>10:20 AM</td>                                          
+                    </tr> 
+                    
+                    <tr>                                                       
+                        <td>LAB-PC-06</td>                                         
+                        <td>CSE</td>                                           
+                        <td>28%</td>                                               
+                        <td>45%</td>                                           
+                        <td>60%</td>                                               
+                        <td>📊</td>                                            
+                        <td><span class="Status connected">Connected</span></td>    
+                        <td>10:20 AM</td>                                      
+                    </tr>                                                          
+                    
+                </tbody>
+            </table>
+        </section>
+
+        <div class="pagination">
+            <div class="page-buttons">
+                <button><</button>
+                <button class="active">1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>></button>
+            </div>
+            <p>Showing 1-10 of 30</p>
+        </div>
+    </main>
 </body>
 </html>
